@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Nama Organisasi] — Ekstrakurikuler Pramuka [Nama Sekolah]</title>
+<meta name="description" content="Website resmi ekstrakurikuler Pramuka [Nama Sekolah].">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#home" class="brand"><span class="logo" data-img="assets/images/logo.png">[Logo]</span><b>[Nama Organisasi]</b></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="menu" id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#identity">Identity</a><a href="#activities">Activities</a><a href="#gallery">Gallery</a><a href="#achievements">Achievements</a><a href="#team">Our Team</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg ph" id="heroBg" style="--img:url(assets/images/hero.jpg)"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <p class="period">Periode [2025/2026] · Angkatan [ke-…]</p>
+    <h1>More than an organization.<br>One spirit, one family.</h1>
+    <p class="lead">[Slogan organisasi]. [Deskripsi singkat tentang siapa kalian, dalam dua kalimat.]</p>
+    <div class="btns"><a href="#about" class="btn gold">Explore Organization</a><a href="#activities" class="btn line">Our Activities</a></div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll"><span></span>Scroll</a>
+</section>
+
+<section class="sec" id="about"><div class="wrap split">
+  <div>
+    <h2>About the<br>Organization</h2>
+    <p>[Cerita organisasi: bagaimana Pramuka di [Nama Sekolah] bermula dan siapa yang menggerakkannya.]</p>
+    <p>[Sejarah ekstrakurikuler di sekolah: tahun berdiri, pendiri, dan momen penting.]</p>
+    <div class="vm">
+      <div><h4>Visi</h4><p>[Isi visi organisasi]</p></div>
+      <div><h4>Misi</h4><p>[Isi misi organisasi]</p></div>
+      <div><h4>Tujuan</h4><p>[Tujuan pembentukan organisasi]</p></div>
+    </div>
+  </div>
+  <div class="photos"><div class="ph tall" style="--img:url(assets/images/about-1.jpg)"></div><div class="ph sq" style="--img:url(assets/images/about-2.jpg)"></div></div>
+</div></section>
+
+<section class="sec dark" id="identity"><div class="wrap">
+  <h2>Organization Identity</h2>
+  <div class="cards4" id="identityCards"></div>
+</div></section>
+
+<section class="sec cream2" id="values"><div class="wrap">
+  <h2>Our Values</h2>
+  <div class="vals" id="valueList"></div>
+</div></section>
+
+<section class="sec" id="activities"><div class="wrap">
+  <h2>Activities &amp; Programs</h2>
+  <div class="chips" id="actFilter"></div>
+  <div class="acts" id="actList"></div>
+</div></section>
+
+<section class="sec cream2" id="gallery"><div class="wrap">
+  <h2>Photo Gallery</h2>
+  <div class="chips" id="galFilter"></div>
+  <div class="masonry" id="galGrid"></div>
+</div></section>
+
+<section class="sec dark" id="achievements"><div class="wrap">
+  <h2>Achievements &amp; Milestones</h2>
+  <div class="tl" id="timeline"></div>
+  <div class="cards4" id="achCards"></div>
+</div></section>
+
+<section class="sec" id="team"><div class="wrap">
+  <h2>Meet Our Team</h2>
+  <div class="chips" id="teamFilter"></div>
+  <div class="team" id="teamGrid"></div>
+</div></section>
+
+<section class="join"><div class="wrap">
+  <h2>Your journey<br>starts here.</h2>
+  <p>[Ceritakan pengalaman, kesempatan berkembang, dan kebersamaan yang akan didapat anggota baru.]</p>
+  <div class="btns"><a href="#contact" class="btn gold">Hubungi Pengurus</a><a href="#" class="btn line" id="regLink">Info Pendaftaran</a></div>
+</div></section>
+</main>
+
+<footer class="foot" id="contact"><div class="wrap fgrid">
+  <div><span class="logo" data-img="assets/images/logo.png">[Logo]</span><h3>[Nama Organisasi]</h3><p>Ekstrakurikuler Pramuka<br>[Nama Sekolah]</p></div>
+  <div><h4>Alamat</h4><p>[Alamat sekolah lengkap]</p></div>
+  <div><h4>Kontak</h4><p><a href="https://instagram.com/[akun]" target="_blank" rel="noopener">Instagram @[akun]</a><br><a href="tel:+62[nomor]">+62 [nomor kontak]</a><br><a href="mailto:[email]">[email]</a></p></div>
+</div>
+<p class="copy">© <span id="yr"></span> [Nama Organisasi] · [Nama Sekolah]</p></footer>
+
+<button class="top" id="top" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" id="lbX" aria-label="Tutup"><i data-lucide="x"></i></button>
+  <button class="lb-n prev" id="lbP" aria-label="Sebelumnya"><i data-lucide="chevron-left"></i></button>
+  <div class="lb-img ph" id="lbImg"></div>
+  <button class="lb-n next" id="lbN" aria-label="Berikutnya"><i data-lucide="chevron-right"></i></button>
+  <p id="lbCap"></p>
+</div>
+</body>
+</html>
